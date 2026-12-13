@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: vibranedge-edge-ai
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+      - key: VIBRANEDGE_STATIC_DIR
+        value: /app/static
+      - key: VIBRANEDGE_DB_PATH
+        value: /app/data/vibranedge.db

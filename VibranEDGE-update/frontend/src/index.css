@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    --bg-canvas: #090d16;
+    --bg-panel: #101726;
+    --bg-panel-elevated: #161f33;
+    --border-panel: #23304a;
+    --neon-green: #00E676;
+    --neon-cyan: #00E5FF;
+    --warn-amber: #FFB300;
+    --alert-red: #FF1744;
+  }
+
+  body {
+    font-family: 'Inter', system-ui, -apple-system, Segoe UI, sans-serif;
+    background-color: var(--bg-canvas);
+    color: #e2e8f0;
+    margin: 0;
+  }
+
+  .font-mono-tech {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+}
+
+/* Industrial panel styling */
+.eng-card {
+  background: linear-gradient(180deg, rgba(18, 26, 43, 0.96) 0%, rgba(13, 19, 32, 0.98) 100%);
+  border: 1px solid #22304a;
+  border-radius: 0.75rem;
+  box-shadow: 0 10px 30px -12px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.eng-card-critical {
+  border-color: rgba(255, 23, 68, 0.65);
+  box-shadow: 0 0 24px -6px rgba(255, 23, 68, 0.35), inset 0 1px 0 rgba(255, 23, 68, 0.15);
+}
+
+.eng-card-warning {
+  border-color: rgba(255, 179, 0, 0.55);
+  box-shadow: 0 0 22px -8px rgba(255, 179, 0, 0.25), inset 0 1px 0 rgba(255, 179, 0, 0.12);
+}
+
+/* Subtle industrial grid backdrop */
+.bg-industrial-grid {
+  background-image:
+    radial-gradient(circle at 18% 0%, rgba(0, 229, 255, 0.07), transparent 42%),
+    radial-gradient(circle at 85% 12%, rgba(0, 230, 118, 0.05), transparent 36%),
+    linear-gradient(to right, rgba(34, 48, 74, 0.16) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(34, 48, 74, 0.16) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 36px 36px, 36px 36px;
+}
+
+/* Custom thin dark scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0f1a;
+}
+::-webkit-scrollbar-thumb {
+  background: #273652;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #384d73;
+}
